@@ -1,5 +1,7 @@
 # Bienvenue sur le Docs-as-Code Starter
-             By Emmanuel
+
+By Emmanuel
+
 Ce site est généré depuis du **Markdown versionné en Git** et déployé par **GitHub Actions**.
 
 ## Principes
