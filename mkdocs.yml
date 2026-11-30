@@ -1,0 +1,45 @@
+site_name: Docs-as-Code Starter
+site_description: Documentation Docs-as-Code avec MkDocs Material + GitHub Actions
+site_url: https://example.github.io/docs-as-code-starter/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Passer en mode sombre
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Passer en mode clair
+
+markdown_extensions:
+  - admonition
+  - codehilite:
+      guess_lang: false
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search
+
+nav:
+  - Accueil: index.md
+  - Guide de démarrage: guides/quickstart.md
+  - Pipeline CI/CD: guides/pipeline.md
+  - ADR: adr/0001-docs-as-code.md
+
+strict: true
